@@ -9,3 +9,5 @@ Live index: https://claudejatin1.github.io/all-projects/
 | ChartBE | [API](https://chartbe.onrender.com) | [ChartBE](https://github.com/claudejatin1/ChartBE) |
 | System Design | [Site](https://claudejatin1.github.io/systemDesign/) | [systemDesign](https://github.com/claudejatin1/systemDesign) |
 | TempleRunSubwaySurfer | [Play](https://claudejatin1.github.io/TempleRunSubwaySurfer/) | [TempleRunSubwaySurfer](https://github.com/claudejatin1/TempleRunSubwaySurfer) |
+| HALYARD | [Play](https://claudejatin1.github.io/spiderman/) | [spiderman](https://github.com/claudejatin1/spiderman) |
+| The House Won't Let You Die | [Play](https://claudejatin1.github.io/horror-house/) | [horror-house](https://github.com/claudejatin1/horror-house) |
