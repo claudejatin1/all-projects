@@ -4,9 +4,9 @@ Live index: https://claudejatin1.github.io/all-projects/
 
 | Project | Live | Repo |
 |---|---|---|
+| Mountain King | [Play](https://claudejatin1.github.io/truck-simulator/) | [truck-simulator](https://github.com/claudejatin1/truck-simulator) |
 | KESTREL: Solace Bay | [Play](https://claudejatin1.github.io/iron-man/) | [iron-man](https://github.com/claudejatin1/iron-man) |
 | Thunderwake: Saga of the Thunderer | [Play](https://claudejatin1.github.io/thor/) | [thor](https://github.com/claudejatin1/thor) |
-| Mountain King | [Play](https://claudejatin1.github.io/truck-simulator/) | [truck-simulator](https://github.com/claudejatin1/truck-simulator) |
 | Delivery Dash – Food Rush! | [Play](https://claudejatin1.github.io/food-delivery/) | [food-delivery](https://github.com/claudejatin1/food-delivery) |
 | Aerolith: Stormfall | [Play](https://claudejatin1.github.io/superman/) | [superman](https://github.com/claudejatin1/superman) |
 | The Last Ward | [Play](https://claudejatin1.github.io/horror-hospital/) | [horror-hospital](https://github.com/claudejatin1/horror-hospital) |
