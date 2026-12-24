@@ -4,6 +4,7 @@ Live index: https://claudejatin1.github.io/all-projects/
 
 | Project | Live | Repo |
 |---|---|---|
+| Kharvold: The Buried King | [Play](https://claudejatin1.github.io/hulku/) | [hulku](https://github.com/claudejatin1/hulku) |
 | Mountain King | [Play](https://claudejatin1.github.io/truck-simulator/) | [truck-simulator](https://github.com/claudejatin1/truck-simulator) |
 | KESTREL: Solace Bay | [Play](https://claudejatin1.github.io/iron-man/) | [iron-man](https://github.com/claudejatin1/iron-man) |
 | Thunderwake: Saga of the Thunderer | [Play](https://claudejatin1.github.io/thor/) | [thor](https://github.com/claudejatin1/thor) |
