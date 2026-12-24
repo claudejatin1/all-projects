@@ -4,9 +4,22 @@ Live index: https://claudejatin1.github.io/all-projects/
 
 | Project | Live | Repo |
 |---|---|---|
+| KESTREL: Solace Bay | [Play](https://claudejatin1.github.io/iron-man/) | [iron-man](https://github.com/claudejatin1/iron-man) |
+| Thunderwake: Saga of the Thunderer | [Play](https://claudejatin1.github.io/thor/) | [thor](https://github.com/claudejatin1/thor) |
 | Trading Portal | [Portal](https://claudejatin1.github.io/trading-portal/) · [Backtest](https://claudejatin1.github.io/trading-portal/backtest/) | [trading-portal](https://github.com/claudejatin1/trading-portal) |
 | System Design | [Site](https://claudejatin1.github.io/systemDesign/) | [systemDesign](https://github.com/claudejatin1/systemDesign) |
 | TempleRunSubwaySurfer | [Play](https://claudejatin1.github.io/TempleRunSubwaySurfer/) | [TempleRunSubwaySurfer](https://github.com/claudejatin1/TempleRunSubwaySurfer) |
 | HALYARD | [Play](https://claudejatin1.github.io/spiderman/) | [spiderman](https://github.com/claudejatin1/spiderman) |
 | The House Won't Let You Die | [Play](https://claudejatin1.github.io/horror-house/) | [horror-house](https://github.com/claudejatin1/horror-house) |
 | Long Rein | [Play](https://claudejatin1.github.io/horse-riding/) | [horse-riding](https://github.com/claudejatin1/horse-riding) |
+
+## Add a project
+
+1. Save a 16:10 screenshot as `shots/<repo>.webp`, about 880 × 550.
+2. In `index.html`, copy one `<li class="card">` block to where you want it in the list (newest first). Change its image, name, description and links, and set `data-kind` to `game` or `tool`. The counts and search update themselves.
+3. If the phone crop cuts off the subject, set `object-position` on the image.
+4. Add a row to the table above.
+
+The first two cards have the extra class `feature`, which makes them large. Move it when newer projects take their place.
+
+The page font is Archivo, under the licence in `fonts/archivo-LICENSE.txt`.

@@ -4,88 +4,224 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>All projects · claudejatin1</title>
+<meta name="description" content="Browser games and tools by claudejatin1, with links to play each one and see its code.">
+<meta name="theme-color" content="#e6ebee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14191d" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314191d'/%3E%3Cpath d='M6 7h9v8H6zM17 7h9v8h-9zM6 17h9v8H6z' fill='%23e6ebee'/%3E%3Cpath d='M17 17h9v8h-9z' fill='%23ff6a3d'/%3E%3C/svg%3E">
 <style>
-  :root { color-scheme: dark; --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; }
-  * { box-sizing: border-box; }
-  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
-  main { max-width:880px; margin:0 auto; padding:48px 20px 64px; }
-  h1 { margin:0 0 4px; font-size:28px; }
-  .sub { color:var(--muted); margin:0 0 32px; }
-  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; display:flex; flex-direction:column; gap:10px; }
-  .card h2 { margin:0; font-size:18px; }
-  .card p { margin:0; color:var(--muted); font-size:14px; flex:1; }
+  @font-face { font-family:"Archivo"; src:url("fonts/archivo.woff2") format("woff2"); font-weight:100 900; font-stretch:62% 125%; font-display:swap; }
+
+  :root { color-scheme:light dark; --bg:#e6ebee; --field:#f7f9fa; --text:#14191d; --muted:#4d5a63; --line:#b9c4cb; --accent:#c23c12; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14191d; --field:#1e252a; --text:#eaf0f3; --muted:#a3b0b8; --line:#3b464e; --accent:#ff7d54; }
+  }
+
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0; font:16px/1.5 "Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); -webkit-text-size-adjust:100%; }
+  main { max-width:1240px; margin:0 auto; padding:56px 32px 48px; }
+  a { color:inherit; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+
+  header { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:24px 40px; margin-bottom:36px; }
+  h1 { margin:0; font-size:clamp(40px,6.5vw,76px); line-height:.95; font-weight:800; font-stretch:120%; letter-spacing:-.03em; }
+  .sub { margin:14px 0 0; color:var(--muted); }
+  .sub a, footer a { text-underline-offset:3px; }
+
+  .tools { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; }
+  .kinds { display:flex; gap:4px; }
+  .kinds button { min-height:44px; padding:0 14px; border:0; border-radius:6px; background:none; color:var(--muted); font:inherit; font-weight:600; cursor:pointer; }
+  .kinds button:hover { color:var(--text); }
+  .kinds button[aria-pressed="true"] { background:var(--text); color:var(--bg); }
+  .kinds span { margin-left:4px; font-weight:400; font-variant-numeric:tabular-nums; }
+  input { width:240px; min-height:44px; padding:0 14px; border:1px solid var(--line); border-radius:6px; background:var(--field); color:var(--text); font:inherit; }
+  input::placeholder { color:var(--muted); opacity:1; }
+
+  .grid { list-style:none; margin:0; padding:0; display:grid; gap:44px 28px; grid-template-columns:repeat(6,1fr); }
+  .card { grid-column:span 2; display:flex; flex-direction:column; min-width:0; }
+  .card.feature { grid-column:span 3; }
+  .shot { display:block; overflow:hidden; border-radius:8px; background:var(--line); }
+  .shot img { display:block; width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; }
+  h2 { margin:16px 0 0; font-size:21px; line-height:1.2; font-weight:700; font-stretch:108%; letter-spacing:-.01em; overflow-wrap:anywhere; }
+  .feature h2 { font-size:28px; }
+  .card p { flex:1; margin:6px 0 14px; max-width:58ch; color:var(--muted); font-size:15px; }
   .links { display:flex; flex-wrap:wrap; gap:8px; }
-  a { color:var(--accent); text-decoration:none; }
-  a:hover { text-decoration:underline; }
-  .links a { font-size:14px; border:1px solid var(--line); border-radius:6px; padding:4px 10px; }
-  .links a.live { background:#1f6feb; border-color:#1f6feb; color:#fff; }
-  footer { margin-top:40px; color:var(--muted); font-size:13px; }
+  .links a { display:inline-flex; align-items:center; min-height:44px; padding:0 18px; border:1px solid var(--line); border-radius:6px; font-weight:600; text-decoration:none; }
+  .links a:hover { border-color:var(--text); }
+  .links .go { background:var(--text); border-color:var(--text); color:var(--bg); }
+  .links .go:hover { background:var(--accent); border-color:var(--accent); }
+
+  /* While a filter is on, every card is the same size so the rows stay full. */
+  .filtered .card { grid-column:span 2; }
+  .filtered .feature h2 { font-size:21px; }
+
+  .none { padding:48px 0; font-size:18px; }
+  .none button { min-height:44px; padding:0 6px; border:0; background:none; color:var(--accent); font:inherit; font-weight:600; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+  footer { margin-top:64px; color:var(--muted); font-size:14px; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .shot img { transition:transform .35s ease-out; }
+    .card:hover .shot img { transform:scale(1.03); }
+  }
+  @media (max-width:900px) {
+    .card, .card.feature, .filtered .card { grid-column:span 3; }
+    .feature h2 { font-size:21px; }
+  }
+  /* Phones: the first two stay large, the rest become compact rows. */
+  @media (max-width:600px) {
+    main { padding:32px 18px 40px; }
+    header { margin-bottom:24px; }
+    .tools, input { width:100%; }
+    .kinds { margin-left:-4px; }
+    .kinds button { padding:0 12px; }
+    .grid { gap:28px 0; }
+    .card, .card.feature, .filtered .card { grid-column:1/-1; }
+    .card:not(.feature), .filtered .card { display:grid; grid-template-columns:116px minmax(0,1fr); column-gap:16px; align-items:start; }
+    .card:not(.feature) .shot, .filtered .card .shot { grid-row:1/4; }
+    .card:not(.feature) .shot img, .filtered .card .shot img { aspect-ratio:4/5; }
+    .card:not(.feature) h2, .filtered .card h2 { margin-top:0; font-size:18px; }
+    .card p { margin-bottom:10px; font-size:14px; }
+    .links { gap:6px; }
+    .links a { padding:0 13px; }
+  }
 </style>
 </head>
 <body>
 <main>
-  <h1>All projects</h1>
-  <p class="sub">Links to every project by <a href="https://github.com/claudejatin1">claudejatin1</a>.</p>
-
-  <div class="grid">
-    <section class="card">
-      <h2>Trading Portal</h2>
-      <p>Crypto trading portal with live Delta Exchange India markets, order book, trades and paper trading, plus a backtest page.</p>
-      <div class="links">
-        <a class="live" href="https://claudejatin1.github.io/trading-portal/">Portal</a>
-        <a class="live" href="https://claudejatin1.github.io/trading-portal/backtest/">Backtest</a>
-        <a href="https://github.com/claudejatin1/trading-portal">Repo</a>
+  <header>
+    <div>
+      <h1>All projects</h1>
+      <p class="sub">Browser games and tools by <a href="https://github.com/claudejatin1">claudejatin1</a></p>
+    </div>
+    <div class="tools" id="tools" hidden>
+      <div class="kinds" role="group" aria-label="Show">
+        <button type="button" data-show="" aria-pressed="true">All</button>
+        <button type="button" data-show="game" aria-pressed="false">Games</button>
+        <button type="button" data-show="tool" aria-pressed="false">Tools</button>
       </div>
-    </section>
+      <input type="search" id="find" placeholder="Find a project" aria-label="Find a project" autocomplete="off">
+    </div>
+  </header>
 
-    <section class="card">
-      <h2>System Design</h2>
-      <p>System design project.</p>
+  <!-- One <li> per project, newest first. To add one, copy a block; see README.md. -->
+  <ul class="grid" id="grid">
+    <li class="card feature" data-kind="game">
+      <a class="shot" href="https://claudejatin1.github.io/iron-man/" tabindex="-1" aria-hidden="true"><img src="shots/iron-man.webp" style="object-position:78% 50%" width="1120" height="700" alt=""></a>
+      <h2>KESTREL: Solace Bay</h2>
+      <p>Open-world flight and combat in a winged armored suit, over a neon island city. For phones and desktop.</p>
       <div class="links">
-        <a class="live" href="https://claudejatin1.github.io/systemDesign/">Site</a>
-        <a href="https://github.com/claudejatin1/systemDesign">Repo</a>
+        <a class="go" href="https://claudejatin1.github.io/iron-man/" aria-label="Play: KESTREL: Solace Bay">Play</a>
+        <a class="code" href="https://github.com/claudejatin1/iron-man" aria-label="Code: KESTREL: Solace Bay">Code</a>
       </div>
-    </section>
+    </li>
 
-    <section class="card">
-      <h2>TempleRunSubwaySurfer</h2>
-      <p>Endless runner game.</p>
+    <li class="card feature" data-kind="game">
+      <a class="shot" href="https://claudejatin1.github.io/thor/" tabindex="-1" aria-hidden="true"><img src="shots/thor.webp" width="1120" height="700" alt=""></a>
+      <h2>Thunderwake: Saga of the Thunderer</h2>
+      <p>Norse-myth action with a returning hammer, lightning, seven bosses and six floating realms. For phones and desktop.</p>
       <div class="links">
-        <a class="live" href="https://claudejatin1.github.io/TempleRunSubwaySurfer/">Play</a>
-        <a href="https://github.com/claudejatin1/TempleRunSubwaySurfer">Repo</a>
+        <a class="go" href="https://claudejatin1.github.io/thor/" aria-label="Play: Thunderwake: Saga of the Thunderer">Play</a>
+        <a class="code" href="https://github.com/claudejatin1/thor" aria-label="Code: Thunderwake: Saga of the Thunderer">Code</a>
       </div>
-    </section>
+    </li>
 
-    <section class="card">
-      <h2>HALYARD</h2>
-      <p>Original 3D line-swinging, open-city action game for desktop and mobile browsers.</p>
-      <div class="links">
-        <a class="live" href="https://claudejatin1.github.io/spiderman/">Play</a>
-        <a href="https://github.com/claudejatin1/spiderman">Repo</a>
-      </div>
-    </section>
-
-    <section class="card">
-      <h2>The House Won't Let You Die</h2>
-      <p>Horror game for the browser, best with headphones and a mouse. Contains flashing lights.</p>
-      <div class="links">
-        <a class="live" href="https://claudejatin1.github.io/horror-house/">Play</a>
-        <a href="https://github.com/claudejatin1/horror-house">Repo</a>
-      </div>
-    </section>
-
-    <section class="card">
+    <li class="card" data-kind="game">
+      <a class="shot" href="https://claudejatin1.github.io/horse-riding/" tabindex="-1" aria-hidden="true"><img src="shots/horse-riding.webp" width="880" height="550" alt="" loading="lazy"></a>
       <h2>Long Rein</h2>
       <p>3D open-world horse riding game with five maps, four seasons and changing weather, for desktop and mobile browsers.</p>
       <div class="links">
-        <a class="live" href="https://claudejatin1.github.io/horse-riding/">Play</a>
-        <a href="https://github.com/claudejatin1/horse-riding">Repo</a>
+        <a class="go" href="https://claudejatin1.github.io/horse-riding/" aria-label="Play: Long Rein">Play</a>
+        <a class="code" href="https://github.com/claudejatin1/horse-riding" aria-label="Code: Long Rein">Code</a>
       </div>
-    </section>
-  </div>
+    </li>
+
+    <li class="card" data-kind="game">
+      <a class="shot" href="https://claudejatin1.github.io/spiderman/" tabindex="-1" aria-hidden="true"><img src="shots/spiderman.webp" width="880" height="550" alt="" loading="lazy"></a>
+      <h2>HALYARD</h2>
+      <p>Original 3D line-swinging, open-city action game for desktop and mobile browsers.</p>
+      <div class="links">
+        <a class="go" href="https://claudejatin1.github.io/spiderman/" aria-label="Play: HALYARD">Play</a>
+        <a class="code" href="https://github.com/claudejatin1/spiderman" aria-label="Code: HALYARD">Code</a>
+      </div>
+    </li>
+
+    <li class="card" data-kind="game">
+      <a class="shot" href="https://claudejatin1.github.io/horror-house/" tabindex="-1" aria-hidden="true"><img src="shots/horror-house.webp" width="880" height="550" alt="" loading="lazy"></a>
+      <h2>The House Won't Let You Die</h2>
+      <p>Horror game for the browser, best with headphones and a mouse. Contains flashing lights.</p>
+      <div class="links">
+        <a class="go" href="https://claudejatin1.github.io/horror-house/" aria-label="Play: The House Won't Let You Die">Play</a>
+        <a class="code" href="https://github.com/claudejatin1/horror-house" aria-label="Code: The House Won't Let You Die">Code</a>
+      </div>
+    </li>
+
+    <li class="card" data-kind="game">
+      <a class="shot" href="https://claudejatin1.github.io/TempleRunSubwaySurfer/" tabindex="-1" aria-hidden="true"><img src="shots/TempleRunSubwaySurfer.webp" width="880" height="550" alt="" loading="lazy"></a>
+      <h2>TempleRun<wbr>Subway<wbr>Surfer</h2>
+      <p>Relic Rush, an endless runner. Outrun the stone guardians through temples, jungle and frozen peaks.</p>
+      <div class="links">
+        <a class="go" href="https://claudejatin1.github.io/TempleRunSubwaySurfer/" aria-label="Play: TempleRunSubwaySurfer">Play</a>
+        <a class="code" href="https://github.com/claudejatin1/TempleRunSubwaySurfer" aria-label="Code: TempleRunSubwaySurfer">Code</a>
+      </div>
+    </li>
+
+    <li class="card" data-kind="tool">
+      <a class="shot" href="https://claudejatin1.github.io/trading-portal/" tabindex="-1" aria-hidden="true"><img src="shots/trading-portal.webp" width="880" height="550" alt="" loading="lazy"></a>
+      <h2>Trading Portal</h2>
+      <p>Crypto trading portal with live Delta Exchange India markets, order book, trades and paper trading, plus a backtest page.</p>
+      <div class="links">
+        <a class="go" href="https://claudejatin1.github.io/trading-portal/" aria-label="Portal: Trading Portal">Portal</a>
+        <a class="go" href="https://claudejatin1.github.io/trading-portal/backtest/" aria-label="Backtest: Trading Portal">Backtest</a>
+        <a class="code" href="https://github.com/claudejatin1/trading-portal" aria-label="Code: Trading Portal">Code</a>
+      </div>
+    </li>
+
+    <li class="card" data-kind="tool">
+      <a class="shot" href="https://claudejatin1.github.io/systemDesign/" tabindex="-1" aria-hidden="true"><img src="shots/systemDesign.webp" style="object-position:0 50%" width="880" height="550" alt="" loading="lazy"></a>
+      <h2>System Design</h2>
+      <p>Interactive system design study guide: 16 chapters with live simulators, diagrams, flashcards and quizzes.</p>
+      <div class="links">
+        <a class="go" href="https://claudejatin1.github.io/systemDesign/" aria-label="Open: System Design">Open</a>
+        <a class="code" href="https://github.com/claudejatin1/systemDesign" aria-label="Code: System Design">Code</a>
+      </div>
+    </li>
+  </ul>
+  <p class="none" id="none" role="status" hidden>No project matches that. <button type="button" id="reset">Show all</button></p>
 
   <footer>Source: <a href="https://github.com/claudejatin1/all-projects">github.com/claudejatin1/all-projects</a></footer>
 </main>
+<script>
+  // Filter and search. Without JavaScript the controls stay hidden and every project shows.
+  const cards = [...document.querySelectorAll('.card')];
+  const buttons = [...document.querySelectorAll('[data-show]')];
+  const find = document.getElementById('find');
+  let kind = '';
+
+  for (const b of buttons) {
+    const count = document.createElement('span');
+    count.textContent = cards.filter(c => !b.dataset.show || c.dataset.kind === b.dataset.show).length;
+    b.append(count);
+    b.addEventListener('click', () => { kind = b.dataset.show; update(); });
+  }
+
+  function update() {
+    const words = find.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const c of cards) {
+      // The repository name counts too, so the old names still find a project.
+      const text = (c.textContent + ' ' + c.querySelector('.code').href).toLowerCase();
+      c.hidden = !((!kind || c.dataset.kind === kind) && words.every(w => text.includes(w)));
+      if (!c.hidden) shown++;
+    }
+    for (const b of buttons) b.setAttribute('aria-pressed', b.dataset.show === kind);
+    document.getElementById('grid').classList.toggle('filtered', Boolean(kind || words.length));
+    document.getElementById('none').hidden = shown > 0;
+  }
+
+  find.addEventListener('input', update);
+  document.getElementById('reset').addEventListener('click', () => { kind = ''; find.value = ''; update(); find.focus(); });
+  document.getElementById('tools').hidden = false;
+  update(); // the browser may restore typed text after a reload
+</script>
 </body>
 </html>
