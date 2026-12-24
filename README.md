@@ -6,6 +6,7 @@ Live index: https://claudejatin1.github.io/all-projects/
 |---|---|---|
 | KESTREL: Solace Bay | [Play](https://claudejatin1.github.io/iron-man/) | [iron-man](https://github.com/claudejatin1/iron-man) |
 | Thunderwake: Saga of the Thunderer | [Play](https://claudejatin1.github.io/thor/) | [thor](https://github.com/claudejatin1/thor) |
+| The Last Ward | [Play](https://claudejatin1.github.io/horror-hospital/) | [horror-hospital](https://github.com/claudejatin1/horror-hospital) |
 | Trading Portal | [Portal](https://claudejatin1.github.io/trading-portal/) · [Backtest](https://claudejatin1.github.io/trading-portal/backtest/) | [trading-portal](https://github.com/claudejatin1/trading-portal) |
 | System Design | [Site](https://claudejatin1.github.io/systemDesign/) | [systemDesign](https://github.com/claudejatin1/systemDesign) |
 | TempleRunSubwaySurfer | [Play](https://claudejatin1.github.io/TempleRunSubwaySurfer/) | [TempleRunSubwaySurfer](https://github.com/claudejatin1/TempleRunSubwaySurfer) |
