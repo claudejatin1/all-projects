@@ -4,7 +4,8 @@ Live index: https://claudejatin1.github.io/all-projects/
 
 | Project | Live | Repo |
 |---|---|---|
-| **BattleUltimate** (highlighted) | [Play](https://claudejatin1.github.io/Minimilitia/) | [Minimilitia](https://github.com/claudejatin1/Minimilitia) |
+| **DREADOATH: The Last Warrior** (highlighted) | [Play](https://claudejatin1.github.io/KombatMortal/) | [KombatMortal](https://github.com/claudejatin1/KombatMortal) |
+| BattleUltimate | [Play](https://claudejatin1.github.io/Minimilitia/) | [Minimilitia](https://github.com/claudejatin1/Minimilitia) |
 | Kharvold: The Buried King | [Play](https://claudejatin1.github.io/hulku/) | [hulku](https://github.com/claudejatin1/hulku) |
 | Mountain King | [Play](https://claudejatin1.github.io/truck-simulator/) | [truck-simulator](https://github.com/claudejatin1/truck-simulator) |
 | KESTREL: Solace Bay | [Play](https://claudejatin1.github.io/iron-man/) | [iron-man](https://github.com/claudejatin1/iron-man) |
