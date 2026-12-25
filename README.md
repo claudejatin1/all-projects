@@ -4,6 +4,7 @@ Live index: https://claudejatin1.github.io/all-projects/
 
 | Project | Live | Repo |
 |---|---|---|
+| **BattleUltimate** (highlighted) | [Play](https://claudejatin1.github.io/Minimilitia/) | [Minimilitia](https://github.com/claudejatin1/Minimilitia) |
 | Kharvold: The Buried King | [Play](https://claudejatin1.github.io/hulku/) | [hulku](https://github.com/claudejatin1/hulku) |
 | Mountain King | [Play](https://claudejatin1.github.io/truck-simulator/) | [truck-simulator](https://github.com/claudejatin1/truck-simulator) |
 | KESTREL: Solace Bay | [Play](https://claudejatin1.github.io/iron-man/) | [iron-man](https://github.com/claudejatin1/iron-man) |
@@ -25,6 +26,8 @@ Live index: https://claudejatin1.github.io/all-projects/
 3. If the phone crop cuts off the subject, set `object-position` on the image.
 4. Add a row to the table above.
 
-The first two cards have the extra class `feature`, which makes them large. Move it when newer projects take their place.
+The first card has the extra classes `feature spotlight`, which make it the full-width highlighted panel. Keep only one `spotlight`; new projects go below it.
+
+The next two cards have the class `feature`, which makes them large. Move it when newer projects take their place.
 
 The page font is Archivo, under the licence in `fonts/archivo-LICENSE.txt`.
