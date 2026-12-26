@@ -5,6 +5,7 @@ Live index: https://claudejatin1.github.io/all-projects/
 | Project | Live | Repo |
 |---|---|---|
 | **DREADOATH: The Last Warrior** (highlighted) | [Play](https://claudejatin1.github.io/KombatMortal/) | [KombatMortal](https://github.com/claudejatin1/KombatMortal) |
+| The Final Screening | [Play](https://claudejatin1.github.io/obsession/) | [obsession](https://github.com/claudejatin1/obsession) |
 | UNLET: Beyond Reality | [Play](https://claudejatin1.github.io/backrooms/) | [backrooms](https://github.com/claudejatin1/backrooms) |
 | Mumbai Auto | [Play](https://claudejatin1.github.io/mumbai-auto/) | [mumbai-auto](https://github.com/claudejatin1/mumbai-auto) |
 | BattleUltimate | [Play](https://claudejatin1.github.io/Minimilitia/) | [Minimilitia](https://github.com/claudejatin1/Minimilitia) |
