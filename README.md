@@ -5,6 +5,7 @@ Live index: https://claudejatin1.github.io/all-projects/
 | Project | Live | Repo |
 |---|---|---|
 | **DREADOATH: The Last Warrior** (highlighted) | [Play](https://claudejatin1.github.io/KombatMortal/) | [KombatMortal](https://github.com/claudejatin1/KombatMortal) |
+| One Leap | [Play](https://claudejatin1.github.io/saitama/) | [saitama](https://github.com/claudejatin1/saitama) |
 | Wildkin: Echoes of Elyndra | [Play](https://claudejatin1.github.io/pomemon/) | [pomemon](https://github.com/claudejatin1/pomemon) |
 | Ashen Talon | [Play](https://claudejatin1.github.io/wolverine/) | [wolverine](https://github.com/claudejatin1/wolverine) |
 | Stridefire | [Play](https://claudejatin1.github.io/flash/) | [flash](https://github.com/claudejatin1/flash) |
