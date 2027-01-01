@@ -52,16 +52,16 @@
   .links .go:hover { background:var(--accent); border-color:var(--accent); }
 
   /* The one highlighted project: a full-width panel at the top of the list, in the game's own colours. */
-  .grid:not(.filtered) .spotlight { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,5fr) minmax(0,8fr); grid-template-rows:1fr auto auto auto 1fr; border-radius:12px; overflow:hidden; background:#0d0b14; color:#f6ead6; }
+  .grid:not(.filtered) .spotlight { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,5fr) minmax(0,8fr); grid-template-rows:1fr auto auto auto 1fr; border-radius:12px; overflow:hidden; background:#0b1018; color:#f3ead8; }
   .grid:not(.filtered) .spotlight .shot { grid-area:1/2/-1/3; border-radius:0; }
   .grid:not(.filtered) .spotlight .shot img { height:100%; min-height:420px; }
   .grid:not(.filtered) .spotlight h2 { grid-row:2; margin:0 36px; font-size:clamp(22px,3.25vw,44px); line-height:1.04; font-weight:800; font-stretch:115%; letter-spacing:-.02em; }
-  .grid:not(.filtered) .spotlight p { grid-row:3; margin:18px 36px 26px; color:#c2bccb; font-size:17px; }
+  .grid:not(.filtered) .spotlight p { grid-row:3; margin:18px 36px 26px; color:#b7c0cc; font-size:17px; }
   .grid:not(.filtered) .spotlight .links { grid-row:4; margin:0 36px; }
-  .grid:not(.filtered) .spotlight .links a { border-color:#554a63; }
-  .grid:not(.filtered) .spotlight .links a:hover { border-color:#f6ead6; }
-  .grid:not(.filtered) .spotlight .links .go { padding:0 30px; background:#c8273a; border-color:#c8273a; color:#fff; }
-  .grid:not(.filtered) .spotlight .links .go:hover { background:#dc3a4b; border-color:#dc3a4b; }
+  .grid:not(.filtered) .spotlight .links a { border-color:#46536a; }
+  .grid:not(.filtered) .spotlight .links a:hover { border-color:#f3ead8; }
+  .grid:not(.filtered) .spotlight .links .go { padding:0 30px; background:#f0b45a; border-color:#f0b45a; color:#0b1018; }
+  .grid:not(.filtered) .spotlight .links .go:hover { background:#ffcb7d; border-color:#ffcb7d; }
   .spotlight :focus-visible { outline-color:#ffb35c; }
 
   /* While a filter is on, every card is the same size so the rows stay full. */
@@ -126,6 +126,16 @@
   <!-- The highlighted project comes first, then one <li> per project, newest first. To add one, copy a block; see README.md. -->
   <ul class="grid" id="grid">
     <li class="card feature spotlight" data-kind="game">
+      <a class="shot" href="https://claudejatin1.github.io/from/" tabindex="-1" aria-hidden="true"><img src="shots/from.webp" width="1440" height="900" alt="" style="object-position:100% 50%"></a>
+      <h2>Ambry Fold</h2>
+      <p>3D survival horror in a town where every road leads back in. Keep the lamps lit and the doors shut until sunrise, or play the smiling things outside that talk people into opening up. For phones and desktop.</p>
+      <div class="links">
+        <a class="go" href="https://claudejatin1.github.io/from/" aria-label="Play: Ambry Fold">Play</a>
+        <a class="code" href="https://github.com/claudejatin1/from" aria-label="Code: Ambry Fold">Code</a>
+      </div>
+    </li>
+
+    <li class="card feature" data-kind="game">
       <a class="shot" href="https://claudejatin1.github.io/KombatMortal/" tabindex="-1" aria-hidden="true"><img src="shots/KombatMortal.webp" width="1440" height="900" alt=""></a>
       <h2>DREADOATH: The Last Warrior</h2>
       <p>3D fighting game with eight warriors, an eight-chapter story and live online duels by room code. For phones and desktop.</p>
@@ -145,7 +155,7 @@
       </div>
     </li>
 
-    <li class="card feature" data-kind="game">
+    <li class="card" data-kind="game">
       <a class="shot" href="https://claudejatin1.github.io/saitama/" tabindex="-1" aria-hidden="true"><img src="shots/saitama.webp" width="880" height="550" alt=""></a>
       <h2>One Leap</h2>
       <p>3D superhero planet-jumper. Charge a jump, crack the ground and leap from Earth to the Moon, Mars and 11 more worlds, leaving a crater at each landing. For phones and desktop.</p>
