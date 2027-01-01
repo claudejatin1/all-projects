@@ -4,7 +4,8 @@ Live index: https://claudejatin1.github.io/all-projects/
 
 | Project | Live | Repo |
 |---|---|---|
-| **DREADOATH: The Last Warrior** (highlighted) | [Play](https://claudejatin1.github.io/KombatMortal/) | [KombatMortal](https://github.com/claudejatin1/KombatMortal) |
+| **Ambry Fold** (highlighted) | [Play](https://claudejatin1.github.io/from/) | [from](https://github.com/claudejatin1/from) |
+| DREADOATH: The Last Warrior | [Play](https://claudejatin1.github.io/KombatMortal/) | [KombatMortal](https://github.com/claudejatin1/KombatMortal) |
 | Don’t Look Away | [Play](https://claudejatin1.github.io/ghost/) | [ghost](https://github.com/claudejatin1/ghost) |
 | One Leap | [Play](https://claudejatin1.github.io/saitama/) | [saitama](https://github.com/claudejatin1/saitama) |
 | Wildkin: Echoes of Elyndra | [Play](https://claudejatin1.github.io/pomemon/) | [pomemon](https://github.com/claudejatin1/pomemon) |
